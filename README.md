@@ -3,9 +3,6 @@ This study examines the relationship between acute respiratory infection (ARI) e
 1. How does humidity across states affect ARI ED visits?
 2. Is a colder mean minimum temperature associated with more ARI ED visits? Do cold snaps increase the visits, and do winter storms reduce them?
 3. Are higher air pollution concentrations associated with a higher proportion of ARI ED visits, and is there evidence of a delayed association?
-   
-We find that colder temperatures are associated with a higher ARI share, while humidity, extreme weather days, and air pollution show no strong associations.
-
 
 ```bash
 Model 1:
