@@ -21,6 +21,7 @@ Future research could use daily or weekly data to capture short-term effects and
 
 # References
 Centers for Disease Control and Prevention. (n.d.). NSSP Emergency Department Respiratory Daily [Data set]. https://data.cdc.gov/d/vjzj-u7u8
+
 Durre, I., Squires, M. F., Vose, R. S., Arguez, A., Gross, W. S., Rennie, J. R., & Schreck, C. J. (2022). NOAA's nClimGrid-Daily Version 1 [Data set]. NOAA NCEI. https://doi.org/10.25921/c4gt-r169
 
 NOAA National Centers for Environmental Information. (n.d.). Storm Events Database [Data set]. https://www.ncei.noaa.gov/pub/data/swdi/stormevents/ 
